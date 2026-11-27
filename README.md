@@ -4,7 +4,7 @@
 
 # 👋 Hey, I'm Satyam! 🚀
 
-Welcome to my GitHub universe! I'm a **passionate Full Stack Developer** and **open-source enthusiast** who loves crafting innovative solutions and exploring new tech horizons. Let's build something amazing together! 🌟
+Welcome to my GitHub universe! I love crafting innovative solutions and exploring new tech horizons. Let's build something amazing together! 🌟
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F72F&center=true&vCenter=true&width=500&height=50&lines=Full+Stack+Wizard;Open+Source+Advocate;Tech+Trailblazer" alt="Typing SVG" />
